@@ -1,0 +1,7 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+lost_items.csv
+found_items.csv
+.DS_Store
